@@ -67,7 +67,7 @@ It's a lot easier to spin with the silkworm in it because it helps keep the coco
 
 ## Background in Thailand
 
-Traditional women in Isan have to learn to weave before they can marry. At the miinimum they would need to learn basic weaving of Pha Khao Ma ผ้าขาวม้า like the fabrics shown below.
+Traditionally, women in Isan have to learn to weave to make fabric for the wedding ceremony ([Book: ผ้าทอพื้นเมืองในภาคอีสาน by Silapakorn University](https://www.lib.ru.ac.th/book2/?p=55)). Our teacher shared that at the minimum, they would need to learn basic weaving of Pha Khao Ma (ผ้าขาวม้า) like the fabrics shown below.
 
 ![Arisa's Husband Burton after my relatives helped dress his Pha Khao Ma](../../assets/blog/img/PhaKhaoMaBurton.jpeg "Arisa's Husband Burton after my relatives helped dress his Pha Khao Ma")
 
